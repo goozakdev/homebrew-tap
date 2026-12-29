@@ -1,12 +1,21 @@
 class Obelo < Formula
   desc "Self-hosted media server for movies, TV, and music"
   homepage "https://github.com/goozakdev/obelo-server"
-  url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.5/obelo_0.99.5_darwin_arm64.tar.gz"
-  sha256 "c9a691d058001f3aa160df1ac44439763a67f33d56da7260f4cee312b4700822"
+  version "0.99.6"
   license "AGPL-3.0-only"
 
+  on_macos do
+    on_arm do
+      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.6/obelo_0.99.6_darwin_arm64.tar.gz"
+      sha256 "bbef103c8a16c291a77ff44b12b33075b918222e63b8ebca168ec546951e3f7b"
+    end
+    on_intel do
+      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.6/obelo_0.99.6_darwin_amd64.tar.gz"
+      sha256 "fc1daa67417ebd39c65e20abe99593e268958f1f33de95057daba667ac149f21"
+    end
+  end
+
   depends_on :macos
-  depends_on arch: :arm64
   depends_on "ffmpeg"
 
   def install
