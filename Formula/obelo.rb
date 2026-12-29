@@ -1,17 +1,17 @@
 class Obelo < Formula
   desc "Self-hosted media server for movies, TV, and music"
   homepage "https://github.com/goozakdev/obelo-server"
-  version "0.99.6"
+  version "0.99.7"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.6/obelo_0.99.6_darwin_arm64.tar.gz"
-      sha256 "bbef103c8a16c291a77ff44b12b33075b918222e63b8ebca168ec546951e3f7b"
+      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.7/obelo_0.99.7_darwin_arm64.tar.gz"
+      sha256 "4e7139f8bc347babb76c5536d26327c77dcf963cc293b21e4afee4dc1322c311"
     end
     on_intel do
-      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.6/obelo_0.99.6_darwin_amd64.tar.gz"
-      sha256 "fc1daa67417ebd39c65e20abe99593e268958f1f33de95057daba667ac149f21"
+      url "https://github.com/goozakdev/obelo-server/releases/download/v0.99.7/obelo_0.99.7_darwin_amd64.tar.gz"
+      sha256 "16f5eec2964125eb7278e6c82593ce23e8573e898b88279254a0f94e53ecdddb"
     end
   end
 
